@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a19">
+<title>AlgoQuest — The Algorithm Realms</title>
+<meta name="description" content="Master real algorithms through ten interactive fantasy quests.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" id="brand" aria-label="AlgoQuest campaign"><span class="brand-mark">◆</span><span>ALGO<span>QUEST</span><small>THE ALGORITHM REALMS</small></span></a>
+  <nav aria-label="Main navigation"><button class="nav-btn active" data-view="campaign">Campaign</button><button class="nav-btn" data-view="codex">Codex</button><button class="nav-btn" data-view="stats">Progress</button></nav>
+  <div class="topstats"><span class="xp"><span>✦</span> <b id="xp">0</b> XP</span><div class="avatar" title="Your adventurer">AQ</div></div>
+</header>
+<main class="shell">
+  <aside class="sidebar">
+    <div class="sidebar-head"><span class="eyebrow">YOUR JOURNEY</span><h2>Quest map</h2><div class="progress-track"><div id="progressbar"></div></div><p id="progresslabel">0 of 10 quests completed</p></div>
+    <div id="quest-list" class="quest-list"></div>
+    <div class="sidebar-bottom"><button id="reset-progress" class="quiet">Reset journey</button></div>
+  </aside>
+  <section class="content" id="content"></section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="modal"><div id="modal-content"></div></dialog>
+<script src="algorithms.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
